@@ -113,7 +113,8 @@ export function CareerCircuit({ dept }: { dept: Department }) {
 
       <section className="mx-auto grid max-w-7xl gap-6 px-6 pb-16 lg:grid-cols-[1fr_360px]">
         <div className="relative overflow-hidden rounded-lg border border-border bg-card">
-          <TransformWrapper minScale={1} maxScale={4} onTransform={(_, state) => setZoom(state.scale)} doubleClick={{ disabled: true }} panning={{ excluded: ["cursor-pointer"] }}>
+          <TransformWrapper minScale={1} maxScale={4} onTransform={(_, state) => setZoom(state.scale)} doubleClick={{ disabled: true }} panning={{ excluded: ["cursor-pointer"] }}
+            wheel={{ activationKeys: ["Control", "Meta"] }}>
             {({ zoomIn, zoomOut }) => <>
               <div className="relative z-10 flex items-center justify-end gap-1 border-b border-border bg-background p-1">
                 <Button variant="ghost" size="icon" aria-label="Ampliar pista" title="Ampliar pista" disabled={zoom >= 4} onClick={() => zoomIn(0.3)}><ZoomIn /></Button>
