@@ -1,0 +1,5 @@
+- [x] Corrigir as ligações e os níveis dos cargos de Marketing.
+- [x] Adicionar zoom nas pistas e verificar os controles e a navegação.
+- [x] Aplicar os níveis e as progressões do organograma corrigido em todas as trilhas.
+- [x] Adicionar Crédito & Cadastro, Financeiro, Controladoria & Contabilidade, T.I. e Processos Comerciais.
+- [x] Validar as 12 trilhas, o painel de senioridade e a navegação no navegador.
