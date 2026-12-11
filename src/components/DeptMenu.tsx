@@ -19,7 +19,7 @@ export function DeptMenu() {
   return (
     <div className="sticky top-0 z-30 border-b border-border bg-background/90 backdrop-blur">
       <div className="kerb-stripe h-1.5" />
-      <nav className="mx-auto flex max-w-7xl items-center gap-3 px-6 py-3">
+      <nav className="mx-auto flex max-w-7xl items-center gap-3 overflow-x-auto px-6 py-3">
         <Link
           to="/"
           activeOptions={{ exact: true }}
