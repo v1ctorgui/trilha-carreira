@@ -42,6 +42,9 @@ export const trackRoleOpen = createServerFn({ method: "POST" })
     const { currentUser } = await import("@/server/auth");
     const user = await currentUser();
     if (!user) return { ok: false };
+    const { loadCatalog } = await import("@/server/catalog");
+    const dept = (await loadCatalog()).departments.find((d) => d.slug === data.deptSlug);
+    if (!dept?.roles.some((r) => r.id === data.roleId)) return { ok: false };
     await sql("insert into career_clicks (user_id, dept_slug, role_id) values ($1,$2,$3)", [user.id, data.deptSlug, data.roleId]);
     return { ok: true };
   });
